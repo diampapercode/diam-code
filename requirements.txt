@@ -1,0 +1,10 @@
+torch>=2.0
+torchaudio>=2.0
+transformers>=4.30
+pandas
+numpy
+scipy
+scikit-learn
+librosa
+soundfile
+tqdm
