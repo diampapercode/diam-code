@@ -18,9 +18,9 @@ import pandas as pd
 import torch
 
 from configs.hyperparams import ZIGZAG_HP, NSP_HP, DIALOGUE_RNN_HP, TRAINING
-from data.download_dataset import download_dataset
-from data.extract_features import extract_features
-from data.build_metadata import build_metadata
+from data_config.download_dataset import download_dataset
+from data_config.extract_features import extract_features
+from data_config.build_metadata import build_metadata
 from models.diam import DIAM
 from models.zigzag_nsp import ZigzagWithNSP
 from models.dialogue_rnn import DialogueRNN
